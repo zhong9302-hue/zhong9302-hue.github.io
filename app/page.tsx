@@ -63,19 +63,19 @@ export default function Home() {
                 <span className="status-dot" />
                 前端與網頁開發者
               </div>
-              <p className="hello">嗨，我是 Alex Chen</p>
+              <p className="hello">嗨，我是 Brian Chang</p>
               <h1>
                 打造高擴展性、
                 <span>現代化網頁</span>
-                <br />
+                  <br/>
                 體驗
               </h1>
               <p className="subtitle">
                 資深前端工程師，專精於 React、Next.js 與 TypeScript。熱衷於構建兼具無障礙設計、極致效能與細緻視覺質感的數位架構。
               </p>
               <div className="chips">
-                <span>◆ <b>5 年以上經驗</b></span>
-                <span>↗ <b>40+ 專案交付</b></span>
+                <span>◆ <b>1 年以上經驗</b></span>
+                <span>↗ <b>0+ 專案交付</b></span>
                 <span>⌘ <b>開源專案貢獻者</b></span>
               </div>
               <div className="actions">
@@ -90,60 +90,6 @@ export default function Home() {
                 </a>
               </div>
             </div>
-
-            <div className="console" aria-label="Developer configuration">
-              <div className="console-bar">
-                <div className="traffic">
-                  <i />
-                  <i />
-                  <i />
-                </div>
-                <div className="console-title">‹› &nbsp; DeveloperConfig.ts</div>
-                <div />
-              </div>
-              <div className="code">
-                <p>
-                  <em>interface</em> <b>FullStackEngineer</b> &#123;
-                </p>
-                <p>
-                  &nbsp;&nbsp;name: <span>&apos;Alex Chen&apos;</span>;
-                </p>
-                <p>
-                  &nbsp;&nbsp;role: <span>&apos;Senior Frontend Engineer&apos;</span>;
-                </p>
-                <p>&nbsp;&nbsp;stack: <em>string</em>[];</p>
-                <p>&nbsp;&nbsp;available: <b>boolean</b>;</p>
-                <p>
-                  &nbsp;&nbsp;execute: () =&gt; <em>Promise</em>&lt;<span>&apos;NextGenWeb&apos;</span>&gt;;
-                </p>
-                <p>&#125;</p>
-                <p>
-                  <em>export const</em> <b>alex</b>: <b>FullStackEngineer</b> = &#123;
-                </p>
-                <p>
-                  &nbsp;&nbsp;name: <span>&apos;Alex Chen&apos;</span>,
-                </p>
-                <p>
-                  &nbsp;&nbsp;role: <span>&apos;Lead Architect&apos;</span>,
-                </p>
-                <p>
-                  &nbsp;&nbsp;stack: [<span>&apos;React&apos;</span>, <span>&apos;TypeScript&apos;</span>,{" "}
-                  <span>&apos;Next.js&apos;</span>],
-                </p>
-                <p>
-                  &nbsp;&nbsp;available: <b>true</b>,
-                </p>
-                <p>
-                  &nbsp;&nbsp;execute: <em>async</em> () =&gt;{" "}
-                  <span>&apos;Production Ready&apos;</span>
-                </p>
-                <p>&#125;;</p>
-              </div>
-              <div className="console-status">
-                <span>✓ TypeScript v5.4.2 編譯成功</span>
-                <small>UTF-8</small>
-              </div>
-            </div>
           </div>
         </section>
 
@@ -154,9 +100,7 @@ export default function Home() {
               <h2>精選專案</h2>
               <p>精選的客戶平台、SaaS 產品與分散式軟體系統開發成果。</p>
             </div>
-            <span className="project-count">
-              <i />展示 3 / 共 18 件專案
-            </span>
+            
           </div>
           <div className="project-grid">
             {projects.map((project) => (
@@ -209,7 +153,7 @@ export default function Home() {
               ✉ alex.chen.dev@example.com <small>複製</small>
             </a>
             <div className="social">
-              <a href="#">GitHub</a>
+              <a href="https://github.com/zhong9302-hue">GitHub</a>
               <a href="#">LinkedIn</a>
               <a href="#">Twitter/X</a>
             </div>
@@ -218,20 +162,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <div className="footer-inner">
-          <div>
-            <strong>DevPortfolio<i /></strong>
-            <p>© 2025 DevPortfolio. 保留所有權利。</p>
-          </div>
-          <span className="footer-code">
-            ‹› &nbsp; 基於 Next.js、Tailwind CSS 與 Framer Motion 建構
-          </span>
-          <div className="footer-icons">
-            <span>▣</span>
-            <span>♢</span>
-            <span>◎</span>
-          </div>
-        </div>
+        
       </footer>
     </>
   );
